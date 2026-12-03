@@ -1,8 +1,13 @@
 target/
+out/
 !.mvn/wrapper/maven-wrapper.jar
 !**/src/main/**/target/
 !**/src/test/**/target/
 .kotlin
+.class
+.jar
+.zip
+
 
 ### IntelliJ IDEA ###
 .idea/modules.xml
@@ -36,4 +41,4 @@ build/
 .vscode/
 
 ### Mac OS ###
-.DS_Store
+.DS_Store
